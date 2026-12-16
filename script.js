@@ -21,3 +21,31 @@
 
   items.forEach(function (el) { io.observe(el); });
 })();
+
+(function () {
+  var header = document.querySelector('.top');
+  var btn = document.querySelector('.menu-btn');
+  if (!header || !btn) return;
+
+  function setOpen(open) {
+    header.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+
+  btn.addEventListener('click', function () {
+    setOpen(!header.classList.contains('open'));
+  });
+
+  header.querySelectorAll('.nav a').forEach(function (link) {
+    link.addEventListener('click', function () { setOpen(false); });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+
+  var wide = window.matchMedia('(min-width: 900px)');
+  wide.addEventListener('change', function (e) {
+    if (e.matches) setOpen(false);
+  });
+})();
