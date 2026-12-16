@@ -212,16 +212,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .hero-inner { max-width: 1180px; }
 
-.title {
-  margin-top: 18px;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(3.2rem, 13vw, 10.5rem);
-  line-height: .9;
-  letter-spacing: -.02em;
-  text-transform: uppercase;
-}
-
 .name {
   margin-top: 18px;
   font-family: var(--font-display);
@@ -229,16 +219,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   line-height: 1.15;
   text-transform: uppercase;
   letter-spacing: .01em;
-}
-
-.title-ar {
-  font-family: "Noto Sans Arabic", var(--font-display), "Segoe UI", Tahoma, "Geeza Pro", sans-serif;
-  font-weight: 800;
-  font-size: clamp(2.2rem, 6.5vw, 5rem);
-  line-height: 1.25;
-  letter-spacing: 0;
-  text-transform: none;
-  text-align: left;
 }
 
 .role {
