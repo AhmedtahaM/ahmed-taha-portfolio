@@ -588,6 +588,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .foot p:first-child { color: var(--ink); font-weight: 600; }
 
+.foot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .js .reveal {
   opacity: 0;
   transform: translateY(26px);
