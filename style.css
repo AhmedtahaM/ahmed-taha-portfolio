@@ -414,8 +414,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 .shot {
   width: 100%;
   height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
   margin-top: 6px;
   border: 1px solid var(--line);
+  background: var(--surface-2);
 }
 
 .card-links {
