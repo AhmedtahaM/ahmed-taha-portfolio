@@ -740,3 +740,41 @@ ul { margin: 0; padding: 0; list-style: none; }
   .track { animation: none; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+
+/* About, notes and secondary links (added with the 2026-12-30 content rewrite) */
+.section > .about,
+.section > .more {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.about { display: grid; gap: 18px; }
+
+.about p {
+  max-width: 66ch;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  line-height: 1.7;
+}
+
+.card .note {
+  margin-top: -4px;
+  max-width: 46ch;
+  font-size: .9rem;
+  color: var(--muted);
+}
+
+.more {
+  margin-top: clamp(28px, 4vw, 44px);
+  max-width: 72ch;
+  color: var(--muted);
+}
+
+.more a { color: var(--ink); border-bottom: 1px solid var(--accent); }
+
+.more a:hover { color: var(--accent); }
+
+@media (min-width: 1100px) {
+  .skill-grid { grid-template-columns: repeat(5, 1fr); }
+}
